@@ -24,6 +24,8 @@ The service is designed for distributed bioinformatics, AI, and HPC workflows ru
 
 # Architecture Role
 
+![OmniBioAI HPC Policy Engine Architecture](docs/architecture/omnibioai-hpc-policy-engine-architecture.png)
+
 This service is NOT an authentication system.
 
 Authentication and identity belong to:
